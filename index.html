@@ -1,0 +1,237 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The 14-Day Reset | Playa del Carmen</title>
+    <style>
+        /* Colors & Variables */
+        :root {
+            --sand: #f9f7f2;
+            --ocean: #2c5d63;
+            --stone: #5e6d62;
+            --white: #ffffff;
+            --text: #333333;
+            --accent: #d4a373;
+        }
+
+        /* Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--sand);
+        }
+
+        h1, h2, h3 {
+            font-weight: 300;
+            color: var(--ocean);
+            margin-bottom: 1.5rem;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            font-weight: 300;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Hero Section */
+        header {
+            height: 80vh;
+            background: linear-gradient(rgba(255,255,255,0.3), rgba(255,255,255,0.3)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1500&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .hero-content {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 3rem;
+            max-width: 700px;
+            border-radius: 2px;
+        }
+
+        .hero-content h1 {
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* Sections */
+        section {
+            padding: 5rem 0;
+        }
+
+        .white-bg {
+            background-color: var(--white);
+        }
+
+        /* Pillars Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .pillar-card {
+            padding: 1.5rem;
+            border-left: 1px solid var(--accent);
+        }
+
+        .pillar-card h3 {
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Pricing Table */
+        .pricing-box {
+            border: 1px solid #ddd;
+            padding: 2rem;
+            margin: 1rem 0;
+            background: var(--sand);
+            text-align: center;
+        }
+
+        .price {
+            font-size: 2rem;
+            color: var(--ocean);
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        /* Call to Action */
+        .cta-button {
+            display: inline-block;
+            background-color: var(--ocean);
+            color: white;
+            padding: 1.2rem 2.5rem;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+            margin-top: 2rem;
+            transition: background 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: var(--stone);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--ocean);
+            color: var(--sand);
+            padding: 3rem 0;
+            text-align: center;
+            font-size: 0.8rem;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 600px) {
+            .hero-content h1 {
+                font-size: 1.8rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="hero-content">
+            <h1>14 Days to a New Baseline</h1>
+            <p>A science-backed, ocean-led sanctuary in Playa del Carmen designed for the modern midlife woman.</p>
+            <a href="#apply" class="cta-button">Apply to Join</a>
+        </div>
+    </header>
+
+    <section class="container">
+        <h2>Restore Your Rhythm</h2>
+        <p>You have spent decades building, nurturing, and leading. Now, your body is asking for a new dialogue. Our 14-day immersive experience focuses on nervous system regulation, hormone support, and deep restorative sleep.</p>
+        
+        <div class="grid">
+            <div class="pillar-card">
+                <h3>Nervous System</h3>
+                <p>Evidence-based tools to shift from "tired and wired" to deep calm.</p>
+            </div>
+            <div class="pillar-card">
+                <h3>Hormone Harmony</h3>
+                <p>Nutritional and lifestyle protocols designed for midlife biology.</p>
+            </div>
+            <div class="pillar-card">
+                <h3>Ocean Recovery</h3>
+                <p>Daily salt-water immersion and mineral-rich air grounding.</p>
+            </div>
+            <div class="pillar-card">
+                <h3>True Education</h3>
+                <p>Workshops on sleep science, metabolic health, and plant medicine safety.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="white-bg">
+        <div class="container">
+            <h2>The Experience</h2>
+            <p>We've stripped away the fluff to focus on what actually creates physiological change. No massive swag bags—just deep, intentional restoration.</p>
+            <ul style="margin-left: 1.5rem; margin-bottom: 2rem; list-style-type: square;">
+                <li>Boutique King or Twin-Share Accommodations</li>
+                <li>Daily Hormone-Supportive Yoga & Mobility</li>
+                <li>Chef-Prepared Anti-Inflammatory Brunches & Dinners</li>
+                <li>Two Private 90-Minute Float Sessions</li>
+                <li>Guided Integration Plan for your return home</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="container" id="apply">
+        <h2 style="text-align: center;">Choose Your Sanctuary</h2>
+        <div class="grid">
+            <div class="pricing-box">
+                <h3>The Solo Haven</h3>
+                <span class="price">$5,950 CAD</span>
+                <p>Private King Suite with En-suite Bath</p>
+                <a href="mailto:retreat@example.com?subject=Solo Haven Application" class="cta-button">Apply Now</a>
+            </div>
+            <div class="pricing-box">
+                <h3>The Shared Sanctuary</h3>
+                <span class="price">$4,950 CAD</span>
+                <p>Shared Luxury Suite (Twin Bed)</p>
+                <a href="mailto:retreat@example.com?subject=Shared Sanctuary Application" class="cta-button">Apply Now</a>
+            </div>
+        </div>
+        <p style="text-align: center; margin-top: 2rem; font-style: italic; font-size: 0.9rem;">
+            *Application-based enrollment. $1,000 CAD deposit required upon acceptance.
+        </p>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 The 14-Day Reset | Playa del Carmen, Mexico</p>
+            <p>Educational and Wellness Experience only. Not a medical treatment. Consult your physician before changing protocols.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+```
